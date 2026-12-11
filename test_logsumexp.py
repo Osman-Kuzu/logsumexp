@@ -14,5 +14,11 @@ class T(unittest.TestCase):
             m.logsumexp([])
 
 
+    def test_running(self):
+        acc = m.RunningLogSumExp()
+        acc.add(0.0)
+        acc.add(0.0)
+        self.assertAlmostEqual(acc.value(), math.log(2))
+
 if __name__ == "__main__":
     unittest.main()

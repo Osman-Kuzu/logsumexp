@@ -9,7 +9,7 @@ Prepared before the code. v1 boxes are checked only after the tests pass.
 
 ## Later
 - [ ] Log-sum-exp for a matrix row
-- [ ] A streaming version with a running max
+- [x] A streaming version with a running max
 
 ## Not in this repository
 - No model weights
